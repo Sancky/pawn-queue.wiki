@@ -16,7 +16,7 @@ Queue_InsertValue(queue, 15);
 Queue_InsertValue(queue, 20);
 Queue_InsertValue(queue, 25);
 
-print(Queue_IsFull(queue) ? "Queue is full." : "Queue is not full.");
+printf("Queue is full: %d", Queue_IsFull(queue));
 ``` 
 
 # Returns
