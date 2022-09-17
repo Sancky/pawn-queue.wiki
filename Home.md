@@ -12,4 +12,5 @@
 * [Queue_Contains](test)
 
 # Others
+* [Define an queue](test)
 * [Queue_Foreach](test)
