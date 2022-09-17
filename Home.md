@@ -12,5 +12,5 @@
 * [Queue_Contains](https://github.com/Sancky/pawn-queue/wiki/Queue_Contains)
 
 # Others
-* [Define an queue](https://github.com/Sancky/pawn-queue/wiki/defining_an_queue)
+* [Define a queue variable](https://github.com/Sancky/pawn-queue/wiki/Define-a-queue-variable)
 * [Queue_Foreach](https://github.com/Sancky/pawn-queue/wiki/Queue_Foreach)
