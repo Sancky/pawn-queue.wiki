@@ -1,6 +1,9 @@
 # Example of an queue define
 ```PAWN
 new Queue:name<100, 500>;
+
+// for 1D arrays use
+new QueueArray:name[size]<100, 500>;
 ```
 
 # Remarks
