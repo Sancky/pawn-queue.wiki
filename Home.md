@@ -10,6 +10,7 @@
 * [Queue_Clear](https://github.com/Sancky/pawn-queue/wiki/Queue_Clear)
 * [Queue_GetValuePos](https://github.com/Sancky/pawn-queue/wiki/Queue_GetValuePos)
 * [Queue_Contains](https://github.com/Sancky/pawn-queue/wiki/Queue_Contains)
+* [Queue_Init](https://github.com/Sancky/pawn-queue/wiki/Queue_Init)
 
 # Others
 * [Define a queue variable](https://github.com/Sancky/pawn-queue/wiki/Define-a-queue-variable)
