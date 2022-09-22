@@ -19,4 +19,4 @@ printf("The position of the element 10 is %d.", Queue_GetValuePos(queue, 10));
 ``` 
 
 # Returns
-Returns the position of the element, otherwise -1.
+Returns the position of the element, otherwise INVALID_QUEUE_VALUE.
