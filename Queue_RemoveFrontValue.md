@@ -19,4 +19,4 @@ Queue_RemoveFrontValue(queue);
 ``` 
 
 # Returns
-Returns the removed value, otherwise -1.
+Returns the removed value, otherwise INVALID_QUEUE_VALUE.
