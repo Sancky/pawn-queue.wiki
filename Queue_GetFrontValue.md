@@ -19,4 +19,4 @@ printf("Queue front value is %d.", Queue_GetFrontValue(queue));
 ``` 
 
 # Returns
-Returns the front (first) value from the queue, otherwise -1.
+Returns the front (first) value from the queue, otherwise INVALID_QUEUE_VALUE.
