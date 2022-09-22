@@ -19,4 +19,4 @@ printf("Queue last value is %d.", Queue_GetBackValue(queue));
 ``` 
 
 # Returns
-Returns the back (last) value from the queue, otherwise -1.
+Returns the back (last) value from the queue, otherwise INVALID_QUEUE_VALUE.
