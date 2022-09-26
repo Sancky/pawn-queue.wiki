@@ -12,7 +12,7 @@ Queue_InsertValue(queue, 15);
 Queue_InsertValue(queue, 20);
 Queue_InsertValue(queue, 25);
 
-Queue_Foreach(new i : <queue>) 
+Queue_Foreach(new i : queue) 
 {
     printf("Element %d", i);
 }
@@ -20,4 +20,3 @@ Queue_Foreach(new i : <queue>)
 
 # Remarks
 * `i` is the variable in which is assigned the element.
-* the queue variable is between `<>`.
