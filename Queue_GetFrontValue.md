@@ -8,7 +8,7 @@ Queue_GetFrontValue(queue)
 
 # Example
 ```PAWN
-new Queue:queue<10, 1000>;
+new Queue:queue<10>;
 
 Queue_InsertValue(queue, 1);
 Queue_InsertValue(queue, 2);
