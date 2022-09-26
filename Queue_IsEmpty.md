@@ -8,7 +8,7 @@ Queue_IsEmpty(queue)
 
 # Example
 ```PAWN
-new Queue:queue<5, 1000>;
+new Queue:queue<5>;
 
 printf("Queue is empty: %d", Queue_IsEmpty(queue));
 ``` 
