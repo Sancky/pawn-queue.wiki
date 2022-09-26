@@ -8,7 +8,7 @@ Queue_IsFull(queue)
 
 # Example
 ```PAWN
-new Queue:queue<5, 1000>;
+new Queue:queue<5>;
 
 Queue_InsertValue(queue, 5);
 Queue_InsertValue(queue, 10);
