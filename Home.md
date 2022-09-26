@@ -13,4 +13,4 @@
 
 # Others
 * [Define a queue variable](https://github.com/Sancky/pawn-queue/wiki/Define-a-queue-variable)
-* [Queue_Foreach](https://github.com/Sancky/pawn-queue/wiki/Queue_Foreach)
+* [Foreach](https://github.com/Sancky/pawn-queue/wiki/Foreach)
