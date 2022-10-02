@@ -19,4 +19,4 @@ Queue_Clear(queue);
 ``` 
 
 # Returns
-Returns true for success, otherwise false.
+Doesn't return anything.
